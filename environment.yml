@@ -20,6 +20,7 @@ dependencies:
   - tqdm
   - xarray
   - rioxarray
+  - dask
   - netcdf4
   - tbb[version='>=2021.6']
 prefix: /storage/bettand/miniconda3/envs/streamflow_correlation
