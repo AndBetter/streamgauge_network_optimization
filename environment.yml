@@ -1,0 +1,24 @@
+name: streamflow_correlation
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - rasterio
+  - pandas
+  - numpy
+  - matplotlib
+  - pykrige
+  - scikit-learn
+  - spyder-kernels
+  - pysheds
+  - geopandas
+  - contextily
+  - ca-certificates
+  - certifi
+  - openssl
+  - tqdm
+  - xarray
+  - netcdf4
+  - tbb[version='>=2021.6']
+prefix: /storage/bettand/miniconda3/envs/streamflow_correlation
